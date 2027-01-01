@@ -23,7 +23,7 @@
     "debounce": "^2.2.0",
     "ky": "^1.8.0",
     "lottie-react": "^2.4.1",
-    "papaparse": "^5.5.2",
+    "papaparse": "^5.7.1",
     "react": "^18.2.0",
     "react-confetti": "^6.4.0",
     "react-dom": "^18.2.0",
