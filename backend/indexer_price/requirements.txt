@@ -50,7 +50,7 @@ celery==5.4.0
     # via core (backend/core/pyproject.toml)
 celery-types==0.23.0
     # via core (backend/core/pyproject.toml)
-certifi==2025.10.5
+certifi==2026.10.18
     # via
     #   httpcore
     #   httpx
