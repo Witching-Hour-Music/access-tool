@@ -83,7 +83,7 @@ fastapi==0.115.8
     # via
     #   core (backend/core/pyproject.toml)
     #   sentry-sdk
-filelock==3.20.0
+filelock==4.3.0
     # via virtualenv
 frozenlist==1.8.0
     # via
